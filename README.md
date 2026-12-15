@@ -79,9 +79,9 @@ EcoRide/
 This project was developed collaboratively by:
 
 - Zain Hussain
-- Team Member 2
-- Team Member 3
-- Team Member 4
+- Midhat Zehra
+- Arham Najam
+- Syed Mahad ali
 
 ## 🎓 Academic Information
 
